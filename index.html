@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de projetos e trajetória profissional.">
+  <title>Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Pixelify+Sans:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header container">
+    <a class="brand" href="#home" aria-label="Página inicial"><span class="wordmark" aria-hidden="true">//</span><span class="brand-name">Portfólio</span></a>
+    <nav aria-label="Navegação principal"><a href="#home" aria-current="location">Home</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a></nav>
+  </header>
+  <main id="main">
+    <p id="load-status" class="container status" role="status">Carregando conteúdo…</p>
+    <noscript><p class="container status">Ative o JavaScript para carregar o conteúdo do portfólio.</p></noscript>
+    <section id="home" class="home container" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p id="headline" class="eyebrow" hidden></p>
+          <h1 id="home-title" class="signature">Portfólio</h1>
+          <div class="intro"><div id="portrait" hidden></div><p id="summary" hidden></p></div>
+          <ul id="areas" class="tags" hidden></ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img id="hero-art" src="assets/contours.svg" alt="" width="560" height="480"></div>
+      </div>
+      <div class="home-digests">
+        <section id="featured-section" hidden aria-labelledby="featured-title"><div class="minor-heading"><h2 id="featured-title">Projetos em destaque</h2><a href="#projetos" aria-label="Ver todos os projetos">↗</a></div><div id="featured"></div></section>
+        <section id="recent-section" hidden aria-labelledby="recent-title"><div class="minor-heading"><h2 id="recent-title">Atividades recentes</h2><a href="#atividades" aria-label="Ver o Diário Profissional">↗</a></div><div id="recent"></div></section>
+      </div>
+    </section>
+    <section id="projetos" class="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading"><span class="section-index">/02</span><h2 id="projects-title">Projetos</h2><p>Índice de trabalhos.<br>Processos, tecnologias e resultados.</p></div>
+        <div id="filters" class="filters" role="group" aria-label="Filtrar projetos por categoria" hidden></div>
+        <p id="project-count" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="project-list"></div>
+        <p id="projects-empty" class="empty" hidden>Nenhum projeto publicado por enquanto.</p>
+      </div>
+    </section>
+    <section id="sobre" class="about container" aria-labelledby="about-title">
+      <div class="section-heading"><span class="section-index">/03</span><h2 id="about-title">Sobre</h2><p id="about-intro">Trajetória, formação e prática profissional.</p></div>
+      <div id="biography" class="biography" hidden><div id="bio"></div><img src="assets/contours.svg" alt="" width="560" height="480" loading="lazy"></div>
+      <p id="about-empty" class="empty" hidden>Informações profissionais ainda não publicadas.</p>
+      <div class="credentials"><section id="experience-section" hidden><h3>Experiência</h3><div id="experience"></div></section><section id="education-section" hidden><h3>Formação</h3><div id="education"></div></section><section id="skills-section" hidden><h3>Competências</h3><ul id="skills"></ul></section></div>
+      <section id="atividades" class="journal" aria-labelledby="journal-title" hidden><div class="minor-heading"><h3 id="journal-title">Diário Profissional</h3><span class="rule" aria-hidden="true"></span></div><p class="journal-intro">Registros de atividades profissionais e acadêmicas.</p><div id="activities"></div></section>
+    </section>
+  </main>
+  <footer id="contato" class="container site-footer"><a class="brand" href="#home"><span class="wordmark" aria-hidden="true">//</span><span class="brand-name">Portfólio</span></a><ul id="contacts" hidden></ul><span class="footer-mark" aria-hidden="true">+</span></footer>
+</body>
+</html>

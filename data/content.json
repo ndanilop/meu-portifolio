@@ -1,0 +1,357 @@
+{
+  "profile": {
+    "name": "Danilo Pinto Nascimento",
+    "headline": "Desenvolvimento de software e dados",
+    "summary": "Estudante de Sistemas de Informação na UFF e técnico em Informática pelo IFRJ. Atuo com engenharia e análise de dados na Prefeitura de Niterói, conectando Python, SQL e tecnologias de nuvem a desafios de mobilidade urbana.",
+    "bio": "Desenvolvo software e transformo dados em informação para decisões públicas.\n\nSou estudante de Sistemas de Informação na UFF e técnico em Informática pelo IFRJ. No projeto MobNit, da Prefeitura de Niterói, trabalho com dados de transporte público, GPS e bilhetagem — da ingestão à análise espacial.\n\nMinha trajetória reúne desenvolvimento web, visualização de dados e ensino de Informática. Em projetos colaborativos, contribuo com APIs, bancos de dados e interfaces; na docência, compartilhei conhecimentos de Python, sistemas operacionais e hardware.",
+    "photo": "assets/danilo-retrato.png",
+    "hero_art": null,
+    "areas": [
+      "Engenharia de dados",
+      "Desenvolvimento de software",
+      "Visualização de dados"
+    ]
+  },
+  "projects": [
+    {
+      "id": "olist",
+      "title": "ETL e Data Warehouse · Dataset Olist",
+      "category": "Engenharia de dados",
+      "date": null,
+      "summary": "Projeto colaborativo. Contribuí com notebooks de carga em PostgreSQL, configuração do ambiente Docker, correções no ETL e views analíticas. O projeto utiliza modelagem dimensional para análises de vendas, pagamentos, logística e satisfação.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "featured": true,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/yeslei/projetobd3-etl-dw"
+        }
+      ]
+    },
+    {
+      "id": "libstock",
+      "title": "LibStock · Gestão de acervos de livros",
+      "category": "Desenvolvimento",
+      "date": null,
+      "summary": "Projeto colaborativo. Contribuí com banco de dados, migrations, busca por título, autor e ISBN/código de barras, cadastro e testes de backend. Participei das interfaces de busca e cadastro, validações e integração de alterações.",
+      "technologies": [
+        "FastAPI",
+        "PostgreSQL",
+        "Angular"
+      ],
+      "featured": true,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/yeslei/libstock"
+        }
+      ]
+    },
+    {
+      "id": "meuacervo",
+      "title": "MeuAcervo · Catálogo de discos e coleções",
+      "category": "Desenvolvimento",
+      "date": null,
+      "summary": "Projeto colaborativo. Contribuí com endpoints de home, busca, discos e avaliações, esquema do banco e camadas de serviços e controllers em Java. Desenvolvi páginas em React e configurei o deploy do frontend, com integração à API Discogs.",
+      "technologies": [
+        "Java",
+        "React",
+        "PostgreSQL",
+        "API REST",
+        "Discogs"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/yeslei/trabalho-meuacervo"
+        }
+      ]
+    },
+    {
+      "id": "streaming",
+      "title": "Streaming Analytics Database · UFF",
+      "category": "Bancos de dados",
+      "date": "2025-S2",
+      "summary": "Projeto colaborativo. Contribuí com modelo relacional, consultas SQL, joins, agregações, transações e documentação para análise de audiência, engajamento e faturamento. O projeto inclui índices, views materializadas, triggers e stored procedures.",
+      "technologies": [
+        "SQL",
+        "Modelagem relacional"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/sofiarecreio/trab-bd2"
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "title": "Atlas do Despertar",
+      "category": "Visualização",
+      "date": null,
+      "summary": "Contribuí com visualizações, ajustes de gráficos e deploy da aplicação. Filtros e visões coordenadas permitem explorar relações entre horário de despertar e indicadores de saúde, energia, humor e produtividade, com consultas SQL no navegador.",
+      "technologies": [
+        "JavaScript",
+        "D3.js",
+        "DuckDB-WASM",
+        "SQL"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/ndanilop/vis-dados-trab-final"
+        }
+      ]
+    },
+    {
+      "id": "broadway",
+      "title": "Broadway Maestra Timeline",
+      "category": "Visualização",
+      "date": null,
+      "summary": "Contribuí com estrutura inicial, interações, responsividade e detalhamento de informações em uma visualização temporal de profissionais e produções da Broadway. Inclui leitura de CSV, tratamento de datas, consultas SQL e filtros por ano, pessoa e espetáculo.",
+      "technologies": [
+        "JavaScript",
+        "D3.js",
+        "DuckDB-WASM",
+        "Vite"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/ndanilop/trabalho-vis-dados"
+        }
+      ]
+    },
+    {
+      "id": "transporte",
+      "title": "Sistema de Transporte de Passageiros · UFF",
+      "category": "Bancos de dados",
+      "date": "2025-S1",
+      "summary": "Coautor de um projeto de banco de dados para corridas intermunicipais, com modelagem conceitual e relacional, normalização e scripts SQL de criação, povoamento e consulta.",
+      "technologies": [
+        "PostgreSQL",
+        "SQL",
+        "Modelagem relacional"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/ndanilop/sistema-de-corridas"
+        }
+      ]
+    },
+    {
+      "id": "sus",
+      "title": "Análise de Internações Hospitalares no SUS-RJ",
+      "category": "Análise de dados",
+      "date": "2025-01",
+      "summary": "Realizei análise descritiva de dados de internações, com tratamento de datas, agrupamento mensal, estatísticas e visualização temporal. Desenvolvido entre novembro de 2024 e janeiro de 2025.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Matplotlib"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": [
+        {
+          "label": "Ver repositório",
+          "url": "https://github.com/ndanilop/analise-descritiva-sus"
+        }
+      ]
+    },
+    {
+      "id": "biometria",
+      "title": "Sistema de Controle de Presença por Biometria",
+      "category": "Desenvolvimento",
+      "date": "2023-07",
+      "summary": "Desenvolvimento de sistema com sensor biométrico e banco de dados para registro de presença, consultas de comparecimento e relatórios por aula. Projeto realizado de agosto de 2022 a julho de 2023.",
+      "technologies": [
+        "Biometria",
+        "Banco de dados"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": []
+    },
+    {
+      "id": "olimpiadas",
+      "title": "CRUD Olimpíadas",
+      "category": "Desenvolvimento",
+      "date": null,
+      "summary": "Projeto introdutório de cadastro e gerenciamento de eventos.",
+      "technologies": [
+        "PHP"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": []
+    },
+    {
+      "id": "clinica",
+      "title": "Clínica médica",
+      "category": "Bancos de dados",
+      "date": null,
+      "summary": "Projeto introdutório com banco de dados relacional e phpMyAdmin.",
+      "technologies": [
+        "Banco de dados relacional",
+        "phpMyAdmin"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": []
+    },
+    {
+      "id": "dev-web",
+      "title": "dev-web",
+      "category": "Desenvolvimento",
+      "date": null,
+      "summary": "Projeto introdutório de desenvolvimento web.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "",
+      "links": []
+    }
+  ],
+  "activities": [
+    {
+      "id": "ssmob-analytics-engineer",
+      "title": "Analytics Engineer no MobNit",
+      "date": "2026-06",
+      "category": "Experiência profissional",
+      "description": "Engenharia e análise de dados de mobilidade na Prefeitura de Niterói."
+    },
+    {
+      "id": "mobnit-estagio",
+      "title": "Estágio em Engenharia de Dados",
+      "date": "2025-12",
+      "category": "Experiência profissional",
+      "description": "Ingestão de históricos de transporte público e organização do data lake no MobNit."
+    },
+    {
+      "id": "fag-docencia",
+      "title": "Professor de Informática",
+      "date": "2025-05",
+      "category": "Ensino",
+      "description": "Ensino de Python, informática básica e hardware na FAG, em Tanguá."
+    },
+    {
+      "id": "in-junior-trainee",
+      "title": "Trainee na IN Junior",
+      "date": "2024-03",
+      "category": "Formação",
+      "description": "Formação em desenvolvimento web e trabalho em equipe, de janeiro a março de 2024."
+    },
+    {
+      "id": "conexao-neurodiversa",
+      "title": "Projeto Conexão Neurodiversa",
+      "date": "2023-07",
+      "category": "Extensão e inclusão",
+      "description": "Moderação em proposta de curso preparatório inclusivo, de março a julho de 2023."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Analytics Engineer",
+      "organization": "Prefeitura de Niterói · SSMOB / MobNit",
+      "start": "06/2026",
+      "end": "Atual",
+      "description": "",
+      "highlights": [
+        "Desenvolvimento de notebooks em Python e PySpark no Microsoft Fabric e Azure para tratar dados de mobilidade.",
+        "Cruzamento de GPS, bilhetagem e indicadores de transporte; análise espacial com GeoPandas e DuckDB.",
+        "Monitoramento da qualidade e rastreabilidade dos dados, diagnóstico de falhas e documentação técnica.",
+        "Tradução de necessidades regulatórias em requisitos e revisão técnica de documentos de tecnologia."
+      ]
+    },
+    {
+      "role": "Estagiário de Engenharia de Dados",
+      "organization": "Prefeitura de Niterói · MobNit",
+      "start": "12/2025",
+      "end": "06/2026",
+      "description": "",
+      "highlights": [
+        "Ingestão e tratamento de históricos de transporte com Python, Pandas e ADLS Gen2.",
+        "Organização de pastas e permissões do data lake para apoiar o acesso aos dados.",
+        "Implementação do Watchdog para detectar anomalias de bilhetagem e falhas de ingestão."
+      ]
+    },
+    {
+      "role": "Professor de Informática",
+      "organization": "Fundação de Educação Profissional e Tecnológica de Tanguá · FAG",
+      "start": "05/2025",
+      "end": "12/2025",
+      "description": "",
+      "highlights": [
+        "Ensino de introdução à programação com Python, sistemas operacionais e informática básica.",
+        "Orientação em hardware, montagem e manutenção de computadores.",
+        "Apoio aos alunos no uso de softwares e na resolução de dificuldades técnicas."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bacharelado em Sistemas de Informação",
+      "institution": "Universidade Federal Fluminense · UFF",
+      "start": "08/2023",
+      "end": "Em andamento",
+      "description": "Conclusão prevista para o 2º semestre de 2027."
+    },
+    {
+      "degree": "Técnico em Informática",
+      "institution": "IFRJ · Campus Niterói",
+      "start": "02/2020",
+      "end": "07/2023",
+      "description": ""
+    }
+  ],
+  "skills": [
+    "Dados: Python, SQL, PySpark e Pandas.",
+    "Análise espacial: GeoPandas e DuckDB.",
+    "Engenharia: ETL, data lakes, qualidade e rastreabilidade.",
+    "Nuvem: Azure e Microsoft Fabric.",
+    "Backend: Java, FastAPI, APIs REST e PostgreSQL.",
+    "Interfaces: React, Angular e D3.js.",
+    "Colaboração: Git, Docker e documentação técnica.",
+    "Idiomas: inglês intermediário (B1) e espanhol básico (A2)."
+  ],
+  "social_links": {
+    "email": "danilodn993@gmail.com",
+    "github": "https://github.com/ndanilop",
+    "linkedin": "https://www.linkedin.com/in/danilo-pinto-nascimento"
+  }
+}

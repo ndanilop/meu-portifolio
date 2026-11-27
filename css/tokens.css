@@ -1,0 +1,30 @@
+:root {
+  --color-background: #EDF1F5;
+  --color-text: #172538;
+  --color-surface: #CFDAE6;
+  --color-primary: #FF783F;
+  --color-secondary: #2455A4;
+  --color-muted: #64748B;
+  --color-muted-text: #475569;
+  --font-sans: "Archivo", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --text-display: clamp(3rem, 9vw, 9rem);
+  --text-h1: clamp(2.25rem, 5vw, 4.5rem);
+  --text-h2: clamp(1.75rem, 4vw, 3rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --text-body: clamp(1rem, 1.2vw, 1.125rem);
+  --text-meta: .8125rem;
+  --leading-display: .95;
+  --leading-heading: 1.1;
+  --leading-body: 1.6;
+  --tracking-display: -.04em;
+  --tracking-heading: -.02em;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px;
+  --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  --space-12: 48px; --space-16: 64px; --space-24: 96px;
+  --container: 1280px;
+  --gutter: clamp(16px, 3vw, 48px);
+  --section-space: clamp(48px, 7vw, 96px);
+  --border: 1px solid #172538;
+}
