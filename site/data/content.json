@@ -5,7 +5,7 @@
     "summary": "Atuo com engenharia e análise de dados de mobilidade urbana na Prefeitura de Niterói. Desenvolvo soluções com Python, SQL e tecnologias de nuvem, conectando dados, análise espacial e software.",
     "bio": "Desenvolvo software e transformo dados em informação para decisões públicas.\n\nSou estudante de Sistemas de Informação na UFF e técnico em Informática pelo IFRJ. No projeto MobNit, da Prefeitura de Niterói, trabalho com dados de transporte público, GPS e bilhetagem — da ingestão à análise espacial.\n\nMinha trajetória reúne desenvolvimento web, visualização de dados e ensino de Informática. Em projetos colaborativos, contribuo com APIs, bancos de dados e interfaces; na docência, compartilhei conhecimentos de Python, sistemas operacionais e hardware.",
     "photo": "assets/danilo-retrato.webp",
-    "hero_art": null,
+    "hero_art": "assets/mapa-brasil.svg",
     "areas": [
       "Engenharia de dados",
       "Desenvolvimento de software",
@@ -28,8 +28,8 @@
       ],
       "featured": true,
       "order": 1,
-      "image": "assets/imagem1.svg",
-      "image_alt": "Ilustração conceitual de um fluxo ETL conectando fontes de dados a uma saída analítica.",
+      "image": "assets/portfolio-content-svg/assets/olist.svg",
+      "image_alt": "Ilustração conceitual do projeto ETL e Data Warehouse · Dataset Olist.",
       "links": [
         {
           "label": "Ver repositório",
@@ -50,8 +50,8 @@
       ],
       "featured": false,
       "order": 6,
-      "image": "assets/imagem3.svg",
-      "image_alt": "Ilustração conceitual de registros convergindo para uma estrutura de dados organizada.",
+      "image": "assets/portfolio-content-svg/assets/libstock.svg",
+      "image_alt": "Ilustração conceitual do projeto LibStock · Gestão de acervos de livros.",
       "links": [
         {
           "label": "Ver repositório",
@@ -74,8 +74,8 @@
       ],
       "featured": false,
       "order": 7,
-      "image": "assets/imagem2.svg",
-      "image_alt": "Ilustração conceitual de discos e coleções organizados em órbitas de informação.",
+      "image": "assets/portfolio-content-svg/assets/meuacervo.svg",
+      "image_alt": "Ilustração conceitual do projeto MeuAcervo · Catálogo de discos e coleções.",
       "links": [
         {
           "label": "Ver repositório",
@@ -95,8 +95,8 @@
       ],
       "featured": false,
       "order": 3,
-      "image": "assets/imagem3.svg",
-      "image_alt": "Ilustração conceitual de tabelas relacionadas em uma estrutura analítica.",
+      "image": "assets/portfolio-content-svg/assets/streaming.svg",
+      "image_alt": "Ilustração conceitual do projeto Streaming Analytics Database · UFF.",
       "links": [
         {
           "label": "Ver repositório",
@@ -118,8 +118,8 @@
       ],
       "featured": true,
       "order": 2,
-      "image": "assets/imagem5.svg",
-      "image_alt": "Ilustração conceitual de pontos de dados e uma tendência visual coordenada.",
+      "image": "assets/portfolio-content-svg/assets/atlas.svg",
+      "image_alt": "Ilustração conceitual do projeto Atlas do Despertar.",
       "links": [
         {
           "label": "Ver repositório",
@@ -141,8 +141,8 @@
       ],
       "featured": false,
       "order": 5,
-      "image": "assets/imagem2.svg",
-      "image_alt": "Ilustração conceitual de uma linha do tempo composta por órbitas e eixos.",
+      "image": "assets/portfolio-content-svg/assets/broadway.svg",
+      "image_alt": "Ilustração conceitual do projeto Broadway Maestra Timeline.",
       "links": [
         {
           "label": "Ver repositório",
@@ -163,8 +163,8 @@
       ],
       "featured": false,
       "order": 8,
-      "image": "assets/imagem3.svg",
-      "image_alt": "Ilustração conceitual de entidades de transporte conectadas a uma base relacional.",
+      "image": "assets/portfolio-content-svg/assets/transporte.svg",
+      "image_alt": "Ilustração conceitual do projeto Sistema de Transporte de Passageiros · UFF.",
       "links": [
         {
           "label": "Ver repositório",
@@ -185,8 +185,8 @@
       ],
       "featured": false,
       "order": 4,
-      "image": "assets/imagem4.svg",
-      "image_alt": "Ilustração conceitual de uma série temporal apresentada em barras analíticas.",
+      "image": "assets/portfolio-content-svg/assets/sus.svg",
+      "image_alt": "Ilustração conceitual do projeto Análise de Internações Hospitalares no SUS-RJ.",
       "links": [
         {
           "label": "Ver repositório",
@@ -206,8 +206,8 @@
       ],
       "featured": false,
       "order": 9,
-      "image": "assets/imagem1.svg",
-      "image_alt": "Ilustração conceitual do fluxo entre um sensor biométrico e registros de presença.",
+      "image": "assets/portfolio-content-svg/assets/biometria.svg",
+      "image_alt": "Ilustração conceitual do projeto Sistema de Controle de Presença por Biometria.",
       "links": []
     },
     {
@@ -221,8 +221,8 @@
       ],
       "featured": false,
       "order": 10,
-      "image": "assets/imagem1.svg",
-      "image_alt": "Ilustração conceitual de um fluxo de cadastro e gerenciamento de eventos.",
+      "image": "assets/portfolio-content-svg/assets/olimpiadas.svg",
+      "image_alt": "Ilustração conceitual do projeto CRUD Olimpíadas.",
       "links": []
     },
     {
@@ -237,8 +237,8 @@
       ],
       "featured": false,
       "order": 11,
-      "image": "assets/imagem3.svg",
-      "image_alt": "Ilustração conceitual de registros clínicos organizados em uma base relacional.",
+      "image": "assets/portfolio-content-svg/assets/clinica.svg",
+      "image_alt": "Ilustração conceitual do projeto Clínica médica.",
       "links": []
     },
     {
@@ -254,8 +254,8 @@
       ],
       "featured": false,
       "order": 12,
-      "image": "assets/imagem5.svg",
-      "image_alt": "Ilustração conceitual de elementos conectados em uma composição de desenvolvimento web.",
+      "image": "assets/portfolio-content-svg/assets/dev-web.svg",
+      "image_alt": "Ilustração conceitual do projeto dev-web.",
       "links": []
     }
   ],
@@ -265,35 +265,45 @@
       "title": "Analytics Engineer no MobNit",
       "date": "2026-06",
       "category": "Experiência profissional",
-      "description": "Engenharia e análise de dados de mobilidade na Prefeitura de Niterói."
+      "description": "Engenharia e análise de dados de mobilidade na Prefeitura de Niterói.",
+      "image": "assets/portfolio-content-svg/assets/ssmob-analytics-engineer.svg",
+      "image_alt": "Ilustração conceitual da atividade Analytics Engineer no MobNit."
     },
     {
       "id": "mobnit-estagio",
       "title": "Estágio em Engenharia de Dados",
       "date": "2025-12",
       "category": "Experiência profissional",
-      "description": "Ingestão de históricos de transporte público e organização do data lake no MobNit."
+      "description": "Ingestão de históricos de transporte público e organização do data lake no MobNit.",
+      "image": "assets/portfolio-content-svg/assets/mobnit-estagio.svg",
+      "image_alt": "Ilustração conceitual da atividade Estágio em Engenharia de Dados."
     },
     {
       "id": "fag-docencia",
       "title": "Professor de Informática",
       "date": "2025-05",
       "category": "Ensino",
-      "description": "Ensino de Python, informática básica e hardware na FAG, em Tanguá."
+      "description": "Ensino de Python, informática básica e hardware na FAG, em Tanguá.",
+      "image": "assets/portfolio-content-svg/assets/fag-docencia.svg",
+      "image_alt": "Ilustração conceitual da atividade Professor de Informática."
     },
     {
       "id": "in-junior-trainee",
       "title": "Trainee na IN Junior",
       "date": "2024-03",
       "category": "Formação",
-      "description": "Formação em desenvolvimento web e trabalho em equipe, de janeiro a março de 2024."
+      "description": "Formação em desenvolvimento web e trabalho em equipe, de janeiro a março de 2024.",
+      "image": "assets/portfolio-content-svg/assets/in-junior-trainee.svg",
+      "image_alt": "Ilustração conceitual da atividade Trainee na IN Junior."
     },
     {
       "id": "conexao-neurodiversa",
       "title": "Projeto Conexão Neurodiversa",
       "date": "2023-07",
       "category": "Extensão e inclusão",
-      "description": "Moderação em proposta de curso preparatório inclusivo, de março a julho de 2023."
+      "description": "Moderação em proposta de curso preparatório inclusivo, de março a julho de 2023.",
+      "image": "assets/portfolio-content-svg/assets/conexao-neurodiversa.svg",
+      "image_alt": "Ilustração conceitual da atividade Projeto Conexão Neurodiversa."
     }
   ],
   "experience": [

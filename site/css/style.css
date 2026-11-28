@@ -649,12 +649,16 @@ p,h2,h3,h4,a,li {
   .home-digests {
     gap:32px;
   }
-  .project,.project.has-image {
-    grid-template-columns:44px 80px 1fr;
-    gap:20px;
+  .project {
+    grid-template-columns:44px 70px minmax(0,1fr);
+    gap:16px;
   }
-  .project img {
-    grid-column:3;
+  .project.has-image {
+    grid-template-columns:44px 70px minmax(0,1fr) minmax(240px,.95fr);
+  }
+  .project.has-image img {
+    grid-column:4;
+    align-self:center;
   }
   .section-heading {
     grid-template-columns:40px 1fr 35%;
@@ -1270,5 +1274,91 @@ body {
   .site-header nav a {
     padding-inline: 6px;
     font-size: .85rem;
+  }
+}
+
+/* Cartographic hero and lateral project plates. */
+.hero-art {
+  position: relative;
+  isolation: isolate;
+}
+.hero-art img {
+  object-fit: contain;
+}
+.project-links a::after {
+  content: "\2197";
+  margin-left: 8px;
+  text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.08fr) minmax(390px, .92fr);
+    gap: 0;
+  }
+  .hero-art {
+    margin-left: -42px;
+  }
+  .hero-art img {
+    max-height: 520px;
+  }
+  .signature {
+    font-size: clamp(5.5rem, 8.5vw, 8rem);
+  }
+}
+
+@media (min-width: 768px) {
+  .project.has-image img {
+    width: 100%;
+    max-height: 180px;
+    aspect-ratio: 2.35 / 1;
+    align-self: center;
+    padding: 10px;
+  }
+}
+
+/* New 3:1 conceptual plates. */
+.project img,
+.digest img,
+.activity img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  padding: 0;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(23, 37, 56, .12);
+}
+
+@media (max-width: 767px) {
+  .project,
+  .project.has-image,
+  .projects .project {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .project-number {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 16px;
+  }
+  .project time {
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .project-copy {
+    width: 100%;
+    min-width: 0;
+    margin-top: 18px;
+  }
+  .project img {
+    width: calc(100% - 12px);
+    min-width: 0;
+    max-height: none;
+    margin: 14px 6px 4px;
+    border: 1px solid rgba(23, 37, 56, .28);
   }
 }

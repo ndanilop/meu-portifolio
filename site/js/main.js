@@ -292,7 +292,7 @@ function renderContacts(value) {
 
 async function loadContent() {
   try {
-    const response = await fetch('data/content.json');
+    const response = await fetch('data/content.json', { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!data || typeof data !== 'object' || Array.isArray(data) || !data.profile || !Array.isArray(data.projects) || !Array.isArray(data.activities)) throw new Error('Formato inválido');
