@@ -127,8 +127,6 @@ function renderProfile(profile) {
   $('biography').hidden = !text(p.bio);
   const photo = imageNode(p.photo, name ? `Retrato de ${name}` : 'Retrato', true);
   if (photo) {
-    photo.width = 720;
-    photo.height = 960;
     photo.fetchPriority = 'high';
     $('portrait').append(photo);
     $('portrait').hidden = false;
