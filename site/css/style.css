@@ -207,6 +207,7 @@ ul {
 
 #portrait img {
   width:150px;
+  height:150px;
   aspect-ratio:1;
   object-fit:cover;
 }
@@ -643,6 +644,7 @@ p,h2,h3,h4,a,li {
   }
   #portrait img {
     width:100px;
+    height:100px;
   }
   .home-digests {
     gap:32px;
@@ -821,6 +823,7 @@ p,h2,h3,h4,a,li {
   }
   #portrait img {
     width: 120px;
+    height: 120px;
   }
   .intro:has(#portrait:not([hidden])) p {
     padding-left: 0;
@@ -1134,20 +1137,17 @@ body {
     padding-top: 28px;
   }
   .hero {
-    display: grid;
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 20px 16px;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
   .hero-copy {
-    display: contents;
+    display: block;
   }
   .eyebrow {
-    grid-column: 1 / -1;
-    margin-bottom: 0;
+    margin-bottom: 24px;
   }
   .signature {
-    grid-column: 1 / -1;
-    margin: 0;
+    margin-bottom: 28px;
     font-size: clamp(2.8rem, 15vw, 4.5rem);
     line-height: .92;
     overflow-wrap: normal;
@@ -1156,29 +1156,26 @@ body {
     font-size: .64em;
   }
   .intro {
-    display: contents;
+    display: flex;
+    gap: 16px;
   }
   #portrait {
-    grid-column: 1;
-    grid-row: 3;
-    flex-basis: auto;
+    flex: 0 0 100px;
   }
   #portrait img {
-    width: 112px;
-    aspect-ratio: 4 / 5;
+    width: 100px;
+    height: 100px;
+    aspect-ratio: 1;
   }
   .intro:has(#portrait:not([hidden])) p {
-    grid-column: 2;
-    grid-row: 3;
-    padding: 0;
-    border: 0;
+    padding-left: 16px;
+    border-left: 1px solid var(--color-muted);
     font-size: 1rem;
     line-height: 1.5;
   }
   #areas,
   .home-contacts {
-    grid-column: 1 / -1;
-    margin-top: 0;
+    margin-top: 24px;
   }
   #areas {
     gap: 8px 12px;
@@ -1187,9 +1184,8 @@ body {
     gap: 4px 20px;
   }
   .hero-art {
-    grid-column: 1 / -1;
     max-width: 300px;
-    margin-top: -8px;
+    margin-top: 0;
   }
   .hero-art img {
     max-height: 210px;
@@ -1252,13 +1248,25 @@ body {
   }
 }
 
-@media (max-width: 359px) {
-  .hero {
-    grid-template-columns: 96px minmax(0, 1fr);
+@media (max-width: 480px) {
+  .intro {
+    flex-direction: column;
+    gap: 24px;
+  }
+  #portrait {
+    flex-basis: auto;
   }
   #portrait img {
-    width: 96px;
+    width: 120px;
+    height: 120px;
   }
+  .intro:has(#portrait:not([hidden])) p {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 359px) {
   .site-header nav a {
     padding-inline: 6px;
     font-size: .85rem;
