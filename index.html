@@ -3,8 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de projetos e trajetória profissional.">
-  <title>Portfólio</title>
+  <meta name="description" content="Portfólio de Danilo Pinto Nascimento: engenharia de dados, desenvolvimento de software, análise espacial e mobilidade urbana.">
+  <link rel="canonical" href="https://ndanilop.github.io/meu-portifolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Danilo Pinto Nascimento — Engenharia de dados e software">
+  <meta property="og:description" content="Projetos em engenharia de dados, desenvolvimento de software, análise espacial e mobilidade urbana.">
+  <meta property="og:url" content="https://ndanilop.github.io/meu-portifolio/">
+  <meta property="og:image" content="https://ndanilop.github.io/meu-portifolio/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Danilo Pinto Nascimento — Engenharia de dados e software">
+  <meta name="twitter:description" content="Projetos em engenharia de dados, desenvolvimento de software, análise espacial e mobilidade urbana.">
+  <meta name="twitter:image" content="https://ndanilop.github.io/meu-portifolio/assets/social-card.png">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <title>Danilo Pinto Nascimento — Engenharia de dados e software</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Pixelify+Sans:wght@400&display=swap" rel="stylesheet">
@@ -28,6 +42,7 @@
           <h1 id="home-title" class="signature">Portfólio</h1>
           <div class="intro"><div id="portrait" hidden></div><p id="summary" hidden></p></div>
           <ul id="areas" class="tags" hidden></ul>
+          <ul id="home-contacts" class="home-contacts" aria-label="Contatos profissionais" hidden></ul>
         </div>
         <div class="hero-art" aria-hidden="true"><img id="hero-art" src="assets/contours.svg" alt="" width="560" height="480"></div>
       </div>
@@ -42,6 +57,7 @@
         <div id="filters" class="filters" role="group" aria-label="Filtrar projetos por categoria" hidden></div>
         <p id="project-count" class="sr-only" role="status" aria-live="polite"></p>
         <div id="project-list"></div>
+        <button id="catalog-toggle" class="catalog-toggle" type="button" aria-controls="project-list" aria-expanded="false" hidden>Ver catálogo completo</button>
         <p id="projects-empty" class="empty" hidden>Nenhum projeto publicado por enquanto.</p>
       </div>
     </section>
