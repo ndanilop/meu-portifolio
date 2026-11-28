@@ -53,7 +53,10 @@ function records(value) {
     if (id && seen.has(id)) return false;
     if (id) seen.add(id);
     return true;
-  }).sort((a, b) => dateValue(b.date).localeCompare(dateValue(a.date)));
+  }).sort((a, b) => {
+    const editorial = Number(a.order || 999) - Number(b.order || 999);
+    return editorial || dateValue(b.date).localeCompare(dateValue(a.date));
+  });
 }
 function imageNode(source, alt, eager = false) {
   const url = safeURL(source, true);
@@ -105,15 +108,16 @@ function renderProfile(profile) {
     const title = $('home-title');
     title.replaceChildren();
     title.append(element('span', 'sr-only', name));
-    const first = element('span', 'name-line', parts.shift());
+    const firstName = parts.shift();
+    const first = element('span', 'name-line', firstName);
     first.setAttribute('aria-hidden', 'true');
     title.append(first);
     if (parts.length) {
-      const surname = parts.join(' ');
-      const cut = Math.ceil(surname.length * .48);
+      const serifPart = parts.shift();
+      const pixelPart = parts.join(' ');
       const line = element('span', 'name-line surname');
       line.setAttribute('aria-hidden', 'true');
-      line.append(element('em', '', surname.slice(0, cut)), element('span', 'pixel', surname.slice(cut)));
+      line.append(element('em', '', serifPart), document.createTextNode(' '), element('span', 'pixel', pixelPart));
       title.append(line);
     }
   }
@@ -122,7 +126,13 @@ function renderProfile(profile) {
   $('bio').replaceChildren(...text(p.bio).split(/\n\s*\n/).filter(Boolean).map((paragraph, index) => element('p', index === 0 ? 'bio-lead' : '', paragraph)));
   $('biography').hidden = !text(p.bio);
   const photo = imageNode(p.photo, name ? `Retrato de ${name}` : 'Retrato', true);
-  if (photo) { $('portrait').append(photo); $('portrait').hidden = false; }
+  if (photo) {
+    photo.width = 720;
+    photo.height = 960;
+    photo.fetchPriority = 'high';
+    $('portrait').append(photo);
+    $('portrait').hidden = false;
+  }
   const art = safeURL(p.hero_art, true);
   if (art) {
     $('hero-art').addEventListener('error', () => { $('hero-art').src = 'assets/contours.svg'; }, { once: true });
@@ -137,7 +147,13 @@ function digest(item, activity = false) {
   if (activity) article.append(timeNode(item.date));
   else { const img = imageNode(item.image, text(item.image_alt) || text(item.title)); if (img) article.append(img); }
   const copy = element('div');
-  copy.append(element('h3', '', text(item.title)));
+  const title = element('h3');
+  if (!activity && text(item.id)) {
+    const link = element('a', '', text(item.title));
+    link.href = `#projeto-${text(item.id)}`;
+    title.append(link);
+  } else title.textContent = text(item.title);
+  copy.append(title);
   if (text(item.category)) copy.append(element('p', '', text(item.category)));
   article.append(copy);
   return article;
@@ -148,23 +164,27 @@ function renderProjects(projects) {
   $('featured').replaceChildren(...featured.map((item) => digest(item)));
   const categories = [...new Set(projects.map((item) => text(item.category)).filter(Boolean))];
   const filters = $('filters');
+  const toggle = $('catalog-toggle');
   filters.hidden = !projects.length;
   filters.replaceChildren(element('span', 'filter-label', 'Filtrar:'));
   let selected = null;
+  let expanded = false;
   const choices = [{ label: 'Todos', value: null }, ...categories.map((value) => ({ label: value, value }))];
   const buttons = choices.map((choice) => {
     const button = element('button', '', choice.label);
     button.type = 'button';
     button.setAttribute('aria-controls', 'project-list');
-    button.addEventListener('click', () => { selected = choice.value; draw(); });
+    button.addEventListener('click', () => { selected = choice.value; expanded = choice.value !== null; draw(); });
     filters.append(button);
     return button;
   });
   function draw() {
     buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(selected === choices[i].value)));
-    const visible = projects.filter((item) => selected === null || text(item.category) === selected);
+    const matching = projects.filter((item) => selected === null || text(item.category) === selected);
+    const visible = selected === null && !expanded ? matching.slice(0, 6) : matching;
     $('project-list').replaceChildren(...visible.map((item) => {
       const article = element('article', 'project');
+      article.id = `projeto-${text(item.id)}`;
       const number = element('span', 'project-number', String(projects.indexOf(item) + 1).padStart(2, '0'));
       number.setAttribute('aria-hidden', 'true');
       article.append(number, timeNode(item.date));
@@ -183,7 +203,11 @@ function renderProjects(projects) {
     $('projects-empty').hidden = Boolean(visible.length);
     $('projects-empty').textContent = projects.length ? 'Nenhum projeto nesta categoria.' : 'Nenhum projeto publicado por enquanto.';
     $('project-count').textContent = `${visible.length} ${visible.length === 1 ? 'projeto exibido' : 'projetos exibidos'}.`;
+    toggle.hidden = selected !== null || projects.length <= 6;
+    toggle.textContent = expanded ? 'Mostrar seleção principal' : `Ver catálogo completo (${projects.length})`;
+    toggle.setAttribute('aria-expanded', String(expanded));
   }
+  toggle.addEventListener('click', () => { expanded = !expanded; draw(); if (!expanded) $('projetos').scrollIntoView(); });
   draw();
 }
 function renderActivities(activities) {
@@ -240,12 +264,15 @@ function renderCredentials(data) {
 function renderContacts(value) {
   const email = text(value?.email);
   $('contacts').replaceChildren();
+  $('home-contacts').replaceChildren();
   if (/^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(email)) {
     const item = element('li');
     const link = element('a', '', email);
     link.href = `mailto:${email}`;
     item.append(link);
     $('contacts').append(item);
+    const homeItem = item.cloneNode(true);
+    $('home-contacts').append(homeItem);
   }
   for (const [key, label] of [['github', 'GitHub'], ['linkedin', 'LinkedIn']]) {
     const url = safeURL(value?.[key]);
@@ -255,8 +282,14 @@ function renderContacts(value) {
     link.href = url;
     item.append(externalLink(link));
     $('contacts').append(item);
+    const homeItem = element('li');
+    const homeLink = externalLink(element('a', '', label));
+    homeLink.href = url;
+    homeItem.append(homeLink);
+    $('home-contacts').append(homeItem);
   }
   $('contacts').hidden = !$('contacts').childElementCount;
+  $('home-contacts').hidden = !$('home-contacts').childElementCount;
 }
 
 async function loadContent() {

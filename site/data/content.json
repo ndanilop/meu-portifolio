@@ -1,10 +1,10 @@
 {
   "profile": {
     "name": "Danilo Pinto Nascimento",
-    "headline": "Desenvolvimento de software e dados",
-    "summary": "Estudante de Sistemas de Informação na UFF e técnico em Informática pelo IFRJ. Atuo com engenharia e análise de dados na Prefeitura de Niterói, conectando Python, SQL e tecnologias de nuvem a desafios de mobilidade urbana.",
+    "headline": "Engenharia de dados · software · análise espacial",
+    "summary": "Atuo com engenharia e análise de dados de mobilidade urbana na Prefeitura de Niterói. Desenvolvo soluções com Python, SQL e tecnologias de nuvem, conectando dados, análise espacial e software.",
     "bio": "Desenvolvo software e transformo dados em informação para decisões públicas.\n\nSou estudante de Sistemas de Informação na UFF e técnico em Informática pelo IFRJ. No projeto MobNit, da Prefeitura de Niterói, trabalho com dados de transporte público, GPS e bilhetagem — da ingestão à análise espacial.\n\nMinha trajetória reúne desenvolvimento web, visualização de dados e ensino de Informática. Em projetos colaborativos, contribuo com APIs, bancos de dados e interfaces; na docência, compartilhei conhecimentos de Python, sistemas operacionais e hardware.",
-    "photo": "assets/danilo-retrato.png",
+    "photo": "assets/danilo-retrato.webp",
     "hero_art": null,
     "areas": [
       "Engenharia de dados",
@@ -27,8 +27,9 @@
         "Docker"
       ],
       "featured": true,
-      "image": null,
-      "image_alt": "",
+      "order": 1,
+      "image": "assets/imagem1.svg",
+      "image_alt": "Ilustração conceitual de um fluxo ETL conectando fontes de dados a uma saída analítica.",
       "links": [
         {
           "label": "Ver repositório",
@@ -47,9 +48,10 @@
         "PostgreSQL",
         "Angular"
       ],
-      "featured": true,
-      "image": null,
-      "image_alt": "",
+      "featured": false,
+      "order": 6,
+      "image": "assets/imagem3.svg",
+      "image_alt": "Ilustração conceitual de registros convergindo para uma estrutura de dados organizada.",
       "links": [
         {
           "label": "Ver repositório",
@@ -71,8 +73,9 @@
         "Discogs"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 7,
+      "image": "assets/imagem2.svg",
+      "image_alt": "Ilustração conceitual de discos e coleções organizados em órbitas de informação.",
       "links": [
         {
           "label": "Ver repositório",
@@ -91,8 +94,9 @@
         "Modelagem relacional"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 3,
+      "image": "assets/imagem3.svg",
+      "image_alt": "Ilustração conceitual de tabelas relacionadas em uma estrutura analítica.",
       "links": [
         {
           "label": "Ver repositório",
@@ -112,9 +116,10 @@
         "DuckDB-WASM",
         "SQL"
       ],
-      "featured": false,
-      "image": null,
-      "image_alt": "",
+      "featured": true,
+      "order": 2,
+      "image": "assets/imagem5.svg",
+      "image_alt": "Ilustração conceitual de pontos de dados e uma tendência visual coordenada.",
       "links": [
         {
           "label": "Ver repositório",
@@ -135,8 +140,9 @@
         "Vite"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 5,
+      "image": "assets/imagem2.svg",
+      "image_alt": "Ilustração conceitual de uma linha do tempo composta por órbitas e eixos.",
       "links": [
         {
           "label": "Ver repositório",
@@ -156,8 +162,9 @@
         "Modelagem relacional"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 8,
+      "image": "assets/imagem3.svg",
+      "image_alt": "Ilustração conceitual de entidades de transporte conectadas a uma base relacional.",
       "links": [
         {
           "label": "Ver repositório",
@@ -177,8 +184,9 @@
         "Matplotlib"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 4,
+      "image": "assets/imagem4.svg",
+      "image_alt": "Ilustração conceitual de uma série temporal apresentada em barras analíticas.",
       "links": [
         {
           "label": "Ver repositório",
@@ -197,8 +205,9 @@
         "Banco de dados"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 9,
+      "image": "assets/imagem1.svg",
+      "image_alt": "Ilustração conceitual do fluxo entre um sensor biométrico e registros de presença.",
       "links": []
     },
     {
@@ -211,8 +220,9 @@
         "PHP"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 10,
+      "image": "assets/imagem1.svg",
+      "image_alt": "Ilustração conceitual de um fluxo de cadastro e gerenciamento de eventos.",
       "links": []
     },
     {
@@ -226,8 +236,9 @@
         "phpMyAdmin"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 11,
+      "image": "assets/imagem3.svg",
+      "image_alt": "Ilustração conceitual de registros clínicos organizados em uma base relacional.",
       "links": []
     },
     {
@@ -242,8 +253,9 @@
         "JavaScript"
       ],
       "featured": false,
-      "image": null,
-      "image_alt": "",
+      "order": 12,
+      "image": "assets/imagem5.svg",
+      "image_alt": "Ilustração conceitual de elementos conectados em uma composição de desenvolvimento web.",
       "links": []
     }
   ],
